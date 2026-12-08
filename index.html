@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en-AU">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#111c28" />
+    <title>Wielder of Stars · R013b</title>
+    <link rel="icon" href="assets/star.svg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="front-end">
+    <div id="frontEndBackdrop" aria-hidden="true"></div>
+    <main id="game" aria-label="Wielder of Stars game"></main>
+    <header id="hud" hidden>
+      <div class="identity">
+        <span class="eyebrow" id="realm"></span><strong id="location"></strong
+        ><small id="hero"></small>
+      </div>
+      <div class="resources">
+        <label
+          >VITALITY <span id="hpText"></span
+          ><progress id="hp" max="100"></progress></label
+        ><label>STAMINA <progress id="stamina" max="100"></progress></label
+        ><small id="active"></small>
+      </div>
+      <button id="pause">Journal / Pause <kbd>Esc</kbd></button>
+      <div id="objective" hidden></div>
+    </header>
+    <div id="bossHud" hidden>
+      <span id="bossName">STONE WARDEN</span><progress id="bossHp" max="640"></progress
+      ><small id="bossState"></small>
+    </div>
+    <div id="toast" role="status"></div>
+    <div id="prompt"></div>
+    <footer id="controls" hidden>
+      F Blade · G Guard · Space Dodge · Q House · R Lock · E Interact · Esc Menu
+    </footer>
+    <section
+      id="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalTitle"
+    ></section>
+    <script src="vendor/phaser-3.90.0.min.js"></script>
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>
